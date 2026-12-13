@@ -118,8 +118,10 @@ without code context deciding whether to care, and someone about to
 smoke-test the change. Both come first; the technical detail follows.
 
 - **Lead with a plain-language summary.** What changes for users (say
-  "nothing visible" when true), why it lands now, and the risk with the
-  evidence behind it. No file names, no function names.
+  "nothing visible" when true) and why it lands now. No file names, no
+  function names. Add the risk with the evidence behind it only when the
+  change is dangerous, breaks existing users, or a revert may not fully
+  undo it.
 - **Follow it with a "Manual verification" section a tester can follow
   without reading the diff**, ahead of the technical sections. In this
   order:
@@ -138,6 +140,10 @@ smoke-test the change. Both come first; the technical detail follows.
   statement warrants contradicts it.
 - **Never list what does NOT need testing** — it costs the reader time
   and says nothing they can act on. Leave untouched paths out entirely.
+- **End with this footer** in place of the default Claude Code line,
+  keeping the session link after it:
+
+  🤝 Pair-programmed with [Claude Code](https://claude.com/claude-code)
 
 ## After pushing to a PR
 
